@@ -1,0 +1,10 @@
+name: actions-sanity
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest   # standard Linux runner (free for public repos)
+    steps:
+      - run: echo "✅ Actions works on ${{ runner.os }} for ${{ github.repository }} (run ${{ github.run_id }})"
